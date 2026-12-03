@@ -1,0 +1,11 @@
+
+claim_id,customer_id,claim_type,claim_amount,claim_status,priority
+CLM1001,CUST101,Motor,25000,Approved,High
+CLM1002,CUST102,Health,15000,Submitted,Medium
+CLM1003,CUST103,Property,75000,Approved,High
+CLM1004,CUST104,Motor,12000,Rejected,Low
+CLM1005,CUST105,Health,35000,Approved,Medium
+CLM1006,CUST106,Property,90000,Submitted,High
+CLM1007,CUST107,Motor,18000,Approved,Low
+CLM1008,CUST108,Health,22000,Rejected,Medium
+
