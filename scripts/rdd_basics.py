@@ -165,10 +165,7 @@ def is_valid_claim(row):
         return False
 
     # Claim amount must be positive.
-    if amount <= 0:
-        return False
-
-    return True
+    return amount > 0
 
 
 # filter(): Keep only records that pass validation.
