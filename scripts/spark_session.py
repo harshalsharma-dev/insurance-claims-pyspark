@@ -64,7 +64,7 @@ def main():
     print("Transformation defined.")
     print("No action executed yet.")
 
-    input("\nCheck Spark UI Jobs tab before the action. " "Press Enter to continue...")
+    input("\nCheck Spark UI Jobs tab before the action. Press Enter to continue...")
 
     # 11. Execute an action
     print("\nExecuting count() action...")
@@ -75,9 +75,7 @@ def main():
     print("Action completed successfully.")
 
     # 12. Keep Spark application running for UI inspection
-    input(
-        "\nInspect Spark UI at http://localhost:4040. " "Press Enter to stop Spark..."
-    )
+    input("\nInspect Spark UI at http://localhost:4040. Press Enter to stop Spark...")
 
     # 13. Stop SparkSession
     spark.stop()
