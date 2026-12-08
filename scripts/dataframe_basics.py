@@ -25,7 +25,7 @@ def main():
     print("=" * 60)
 
     # 2. Define CSV file path
-    csv_path = "data/sample_claims.csv"
+    csv_path = "data/claims_2000.csv"
 
     # 3. Load DataFrame using inferred schema
     print("\n--- DataFrame with Inferred Schema ---")
