@@ -1,4 +1,5 @@
 import csv
+import json
 import random
 from pathlib import Path
 
@@ -12,6 +13,9 @@ random.seed(42)
 DATA_DIR = Path("data")
 CLAIMS_FILE = DATA_DIR / "claims_2000.csv"
 CUSTOMERS_FILE = DATA_DIR / "customers_1000.csv"
+
+CLAIMS_JSON_FILE = DATA_DIR / "claims_2000.json"
+CUSTOMERS_JSON_FILE = DATA_DIR / "customers_1000.json"
 
 # Dataset sizes
 TOTAL_CUSTOMERS = 1000
@@ -69,11 +73,20 @@ def save_csv(file_path, records):
         writer.writerows(records)
 
 
+def save_json(file_path, records):
+    with file_path.open("w", encoding="utf-8") as file:
+        for record in records:
+            file.write(json.dumps(record) + "\n")
+
+
 def main():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     customers = generate_customers()
     claims = generate_claims()
+
+    save_json(CUSTOMERS_JSON_FILE, customers)
+    save_json(CLAIMS_JSON_FILE, claims)
 
     save_csv(CUSTOMERS_FILE, customers)
     save_csv(CLAIMS_FILE, claims)
@@ -83,6 +96,8 @@ def main():
     print(f"Claims generated: {len(claims)}")
     print(f"Customer file: {CUSTOMERS_FILE}")
     print(f"Claims file: {CLAIMS_FILE}")
+    print(f"Customer JSON file: {CUSTOMERS_JSON_FILE}")
+    print(f"Claims JSON file: {CLAIMS_JSON_FILE}")
 
 
 if __name__ == "__main__":

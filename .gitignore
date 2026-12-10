@@ -21,3 +21,6 @@ derby.log
 
 # OS files
 .DS_Store
+
+# Generated PySpark processed datasets
+data/processed/
